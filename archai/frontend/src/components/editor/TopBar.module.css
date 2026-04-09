@@ -1,0 +1,68 @@
+.topbar {
+  height: 52px; background: var(--white);
+  border-bottom: 1px solid var(--stone-100);
+  display: flex; align-items: center; padding: 0 16px; gap: 12px;
+  flex-shrink: 0; z-index: 100;
+}
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  cursor: pointer; flex-shrink: 0;
+}
+.logo span { color: var(--gold); }
+.divider { width: 1px; height: 24px; background: var(--stone-100); }
+.projectName {
+  font-size: 13px; color: var(--stone-600); cursor: default;
+  padding: 4px 8px; border-radius: 5px; transition: background 0.15s;
+  display: flex; align-items: center; gap: 8px;
+}
+.projectName:hover { background: var(--off-white); }
+.projectName strong { color: var(--black); font-weight: 500; }
+.editHint { font-size: 10px; color: var(--stone-300); display: none; }
+.projectName:hover .editHint { display: inline; }
+.nameInput {
+  height: 30px; padding: 0 8px; border: 1px solid var(--stone-300);
+  border-radius: 5px; font-size: 13px; font-weight: 500;
+  background: var(--cream); color: var(--black);
+  outline: none; min-width: 200px;
+}
+.tools { display: flex; gap: 2px; margin-left: 8px; }
+.toolBtn {
+  width: 30px; height: 30px; border: none;
+  background: transparent; border-radius: 6px;
+  cursor: pointer; font-size: 14px; color: var(--stone-500);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s;
+}
+.toolBtn:hover { background: var(--off-white); color: var(--black); }
+.toolActive { background: var(--black) !important; color: var(--white) !important; }
+.actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.ghostBtn {
+  height: 30px; padding: 0 12px; border: 1px solid var(--stone-200);
+  background: transparent; color: var(--stone-600); border-radius: 6px;
+  font-size: 12px; cursor: pointer; transition: all 0.15s;
+}
+.ghostBtn:hover { border-color: var(--stone-400); color: var(--black); }
+.ghostBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+.primaryBtn {
+  height: 30px; padding: 0 14px;
+  background: var(--black); color: var(--white); border: none;
+  border-radius: 6px; font-size: 12px; font-weight: 500;
+  cursor: pointer; transition: all 0.15s;
+}
+.primaryBtn:hover { background: var(--stone-800); }
+.aiBadge {
+  display: flex; align-items: center; gap: 6px;
+  height: 28px; padding: 0 12px;
+  background: linear-gradient(135deg, #FBF7F0, #EDE5D5);
+  border: 1px solid var(--gold-light); border-radius: 20px;
+  font-size: 11px; font-weight: 500; color: var(--gold);
+  letter-spacing: 0.05em; cursor: pointer; transition: all 0.2s;
+}
+.aiBadge:hover { background: linear-gradient(135deg, #EDE5D5, #E3D8C2); }
+.aiDot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--gold);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100% { opacity:1;transform:scale(1); } 50% { opacity:0.5;transform:scale(0.8); } }

@@ -1,0 +1,19 @@
+.sidebar {
+  width: 60px; background: var(--white);
+  border-right: 1px solid var(--stone-100);
+  display: flex; flex-direction: column;
+  align-items: center; padding: 10px 0; gap: 2px;
+  flex-shrink: 0;
+}
+.btn {
+  width: 42px; height: 42px; border: none;
+  background: transparent; border-radius: 8px;
+  cursor: pointer; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 2px;
+  color: var(--stone-400); transition: all 0.15s;
+}
+.btn:hover { background: var(--off-white); color: var(--stone-800); }
+.active { background: var(--black) !important; color: var(--white) !important; }
+.icon { font-size: 15px; }
+.label { font-size: 8px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.spacer { flex: 1; }
